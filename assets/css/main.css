@@ -1,0 +1,9 @@
+/* Custom tweaks (Tailwind continua via CDN) */
+:root { --brand-600:#7c3aed; --brand-700:#6d28d9; --brand-800:#5b21b6; }
+.shadow-soft { box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe\:transition-all { transition: none !important; }
+  .motion-safe\:duration-300 { transition-duration: 0ms !important; }
+}
+/* Helper badges, pills etc */
+.badge { font-size:.75rem; padding:.125rem .5rem; border-radius:9999px; background:rgba(148,163,184,.2); }
